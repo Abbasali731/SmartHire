@@ -1,16 +1,28 @@
-# semantic
+# SmartHire – AI Interview Preparation System
 
-A new Flutter project.
+A real time AI powered interview preparation system that simulates technical interviews by generating questions, capturing user responses, and providing instant feedback on correctness and confidence.
 
-## Getting Started
+The application combines large language models, speech recognition, and NLP-based analysis to help users improve both their technical knowledge and communication skills in a structured and interactive environment.
 
-This project is a starting point for a Flutter application.
+## Roles
 
-A few resources to get you started if this is your first Flutter project:
+**User** – Selects a topic, answers interview questions using voice or text, and receives performance insights including correctness and confidence scores.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Key Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Dynamic interview question generation based on any topic
+* Voice and text-based answer input
+* Real-time correctness evaluation with feedback
+* Confidence analysis using NLP
+* Speech-to-text transcription for verbal answers
+* Clean and responsive user interface
+
+## Technology Stack
+
+* Flutter (Frontend)
+* Groq API (LLM + Speech-to-Text)
+* Python Backend (Confidence Analysis)
+
+## Summary
+
+SmartHire replaces traditional interview preparation methods with an intelligent, automated system that provides personalized feedback and helps users build confidence through continuous practice.
